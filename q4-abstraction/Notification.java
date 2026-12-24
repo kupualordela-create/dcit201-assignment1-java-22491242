@@ -1,5 +1,4 @@
 // Name: KUPUALOR RAPHAEL DELALI | Student ID: 22491242 | Question: Q4 (Abstraction)
-N
 public abstract class Notification {
     private final String recipient;
     private final String message;
