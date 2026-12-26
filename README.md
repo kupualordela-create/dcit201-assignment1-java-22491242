@@ -2,8 +2,9 @@
 
 **Name:** KUPUALOR RAPHAEL DELALI  
 **Student ID:** 22491242  
+**Repository:** https://github.com/kupualordela-create/dcit201-assignment1-java-22491242
 
-Object-oriented programming exercises organized into four standalone Java modules.
+Object-oriented programming exercises organized into four standalone Java modules (no `package` statements).
 
 ## Repository Structure
 
@@ -17,7 +18,7 @@ Object-oriented programming exercises organized into four standalone Java module
 - Java Development Kit (JDK) installed and available on `PATH`
 - Terminal / Git Bash opened at the repository root
 
-## Compile & Run
+## How to Compile & Run
 
 From the repository root, compile all four modules into an `out/` directory:
 
